@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-20T12:57:17Z",
+  "generated": "2026-11-29T09:53:10Z",
   "image": "sabnzbd",
   "tags": {
     "latest-aarch64": {
       "app_version": "5.1.3",
       "arch": "aarch64",
-      "generated": "2026-11-20T12:53:28Z",
+      "generated": "2026-11-29T09:50:44Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -16,7 +16,7 @@
               "UNRAR"
             ],
             "name": "7-zip",
-            "version": "26.05"
+            "version": "26.06"
           },
           {
             "licenses": [
@@ -86,7 +86,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libarchive",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -114,7 +114,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libldns",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -156,14 +156,14 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl-lib",
-            "version": "15.1p4"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -177,7 +177,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pkg-bootstrap",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -198,7 +198,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p6"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -233,7 +233,7 @@
               "CDDL-1.0"
             ],
             "name": "FreeBSD-zfs-lib",
-            "version": "15.1p1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -247,7 +247,7 @@
               "PD"
             ],
             "name": "FreeBSD-zoneinfo",
-            "version": "15.1p5"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -261,7 +261,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -354,7 +354,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
           },
           {
             "licenses": [
@@ -375,7 +375,7 @@
               "MIT"
             ],
             "name": "py312-annotated-doc",
-            "version": "0.0.5"
+            "version": "0.0.6"
           },
           {
             "licenses": [
@@ -502,7 +502,7 @@
               "LGPL3"
             ],
             "name": "py312-guessit",
-            "version": "4.4.0"
+            "version": "4.5.1"
           },
           {
             "licenses": [
@@ -637,7 +637,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-pycparser",
-            "version": "3.1"
+            "version": "3.12"
           },
           {
             "licenses": [
@@ -707,7 +707,7 @@
               "MIT"
             ],
             "name": "py312-rebulk",
-            "version": "6.0.1"
+            "version": "6.0.2"
           },
           {
             "licenses": [
@@ -908,7 +908,7 @@
           {
             "name": "annotated-doc",
             "purl": "",
-            "version": "0.0.5"
+            "version": "0.0.6"
           },
           {
             "name": "annotated-types",
@@ -993,7 +993,7 @@
           {
             "name": "guessit",
             "purl": "",
-            "version": "4.4.0"
+            "version": "4.5.1"
           },
           {
             "name": "hachoir",
@@ -1088,7 +1088,7 @@
           {
             "name": "pycparser",
             "purl": "",
-            "version": "3.1"
+            "version": "3.12"
           },
           {
             "name": "pydantic",
@@ -1133,7 +1133,7 @@
           {
             "name": "rebulk",
             "purl": "",
-            "version": "6.0.1"
+            "version": "6.0.2"
           },
           {
             "name": "requests",
@@ -1251,7 +1251,7 @@
     "pkg-aarch64": {
       "app_version": "5.1.3",
       "arch": "aarch64",
-      "generated": "2026-11-20T12:53:32Z",
+      "generated": "2026-11-29T09:50:48Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1332,7 +1332,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libarchive",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -1360,7 +1360,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libldns",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -1402,14 +1402,14 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl-lib",
-            "version": "15.1p4"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -1423,7 +1423,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pkg-bootstrap",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -1444,7 +1444,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p6"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -1479,7 +1479,7 @@
               "CDDL-1.0"
             ],
             "name": "FreeBSD-zfs-lib",
-            "version": "15.1p1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -1493,7 +1493,7 @@
               "PD"
             ],
             "name": "FreeBSD-zoneinfo",
-            "version": "15.1p5"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -1507,14 +1507,14 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "expat",
-            "version": "2.9.0"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -1789,7 +1789,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-oauthlib",
-            "version": "3.3.1"
+            "version": "4.0.1"
           },
           {
             "licenses": [
@@ -2195,7 +2195,7 @@
           {
             "name": "oauthlib",
             "purl": "",
-            "version": "3.3.1"
+            "version": "4.0.1"
           },
           {
             "name": "orjson",
@@ -2358,7 +2358,7 @@
     "pkg-latest-aarch64": {
       "app_version": "5.1.3",
       "arch": "aarch64",
-      "generated": "2026-11-20T12:53:36Z",
+      "generated": "2026-11-29T09:50:52Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2369,7 +2369,7 @@
               "UNRAR"
             ],
             "name": "7-zip",
-            "version": "26.05"
+            "version": "26.06"
           },
           {
             "licenses": [
@@ -2439,7 +2439,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libarchive",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -2467,7 +2467,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libldns",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -2509,14 +2509,14 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl-lib",
-            "version": "15.1p4"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -2530,7 +2530,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pkg-bootstrap",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -2551,7 +2551,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p6"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -2586,7 +2586,7 @@
               "CDDL-1.0"
             ],
             "name": "FreeBSD-zfs-lib",
-            "version": "15.1p1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -2600,7 +2600,7 @@
               "PD"
             ],
             "name": "FreeBSD-zoneinfo",
-            "version": "15.1p5"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -2707,7 +2707,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
           },
           {
             "licenses": [
@@ -2728,7 +2728,7 @@
               "MIT"
             ],
             "name": "py312-annotated-doc",
-            "version": "0.0.5"
+            "version": "0.0.6"
           },
           {
             "licenses": [
@@ -2848,7 +2848,7 @@
               "LGPL3"
             ],
             "name": "py312-guessit",
-            "version": "4.4.0"
+            "version": "4.5.1"
           },
           {
             "licenses": [
@@ -2998,7 +2998,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-pycparser",
-            "version": "3.1"
+            "version": "3.12"
           },
           {
             "licenses": [
@@ -3054,7 +3054,7 @@
               "MIT"
             ],
             "name": "py312-pytz",
-            "version": "2026.5,1"
+            "version": "2026.6,1"
           },
           {
             "licenses": [
@@ -3075,7 +3075,7 @@
               "MIT"
             ],
             "name": "py312-rebulk",
-            "version": "6.0.1"
+            "version": "6.0.2"
           },
           {
             "licenses": [
@@ -3285,7 +3285,7 @@
           {
             "name": "annotated-doc",
             "purl": "",
-            "version": "0.0.5"
+            "version": "0.0.6"
           },
           {
             "name": "annotated-types",
@@ -3365,7 +3365,7 @@
           {
             "name": "guessit",
             "purl": "",
-            "version": "4.4.0"
+            "version": "4.5.1"
           },
           {
             "name": "hachoir",
@@ -3470,7 +3470,7 @@
           {
             "name": "pycparser",
             "purl": "",
-            "version": "3.1"
+            "version": "3.12"
           },
           {
             "name": "pydantic",
@@ -3505,7 +3505,7 @@
           {
             "name": "pytz",
             "purl": "",
-            "version": "2026.5"
+            "version": "2026.6"
           },
           {
             "name": "pyyaml",
@@ -3520,7 +3520,7 @@
           {
             "name": "rebulk",
             "purl": "",
-            "version": "6.0.1"
+            "version": "6.0.2"
           },
           {
             "name": "requests",
