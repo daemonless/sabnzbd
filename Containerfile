@@ -34,7 +34,8 @@ LABEL org.opencontainers.image.title="SABnzbd" \
       io.daemonless.packages="${PACKAGES}"
 
 # Install dependencies
-RUN pkg update && \
+RUN pkg-slim enable && \
+    pkg update && \
     pkg install -y \
     ${PACKAGES} && \
     pkg clean -ay && \
