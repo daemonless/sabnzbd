@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-29T08:49:17Z",
+  "generated": "2026-11-30T09:06:52Z",
   "image": "sabnzbd",
   "tags": {
     "latest-amd64": {
       "app_version": "5.1.3",
       "arch": "amd64",
-      "generated": "2026-11-29T08:48:22Z",
+      "generated": "2026-11-30T09:05:55Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -265,6 +265,13 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
               "MIT"
             ],
             "name": "expat",
@@ -355,6 +362,13 @@
             ],
             "name": "pkg",
             "version": "2.9.3"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
           },
           {
             "licenses": [
@@ -976,11 +990,6 @@
             "version": "50.0.2"
           },
           {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          },
-          {
             "name": "feedparser",
             "purl": "",
             "version": "6.0.12"
@@ -1237,21 +1246,21 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 123,
+        "freebsd": 125,
         "go": 0,
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 70,
+        "python": 69,
         "ruby": 0,
         "rust": 0,
-        "total": 193
+        "total": 194
       }
     },
     "pkg-amd64": {
       "app_version": "5.1.3",
       "arch": "amd64",
-      "generated": "2026-11-29T08:47:08Z",
+      "generated": "2026-11-30T09:05:53Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1511,6 +1520,13 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
               "MIT"
             ],
             "name": "expat",
@@ -1586,6 +1602,13 @@
             ],
             "name": "pkg",
             "version": "2.9.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
           },
           {
             "licenses": [
@@ -2118,11 +2141,6 @@
             "version": "50.0.1"
           },
           {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          },
-          {
             "name": "feedparser",
             "purl": "",
             "version": "6.0.12"
@@ -2344,21 +2362,21 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 111,
+        "freebsd": 113,
         "go": 0,
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 59,
+        "python": 58,
         "ruby": 0,
         "rust": 0,
-        "total": 170
+        "total": 171
       }
     },
     "pkg-latest-amd64": {
       "app_version": "5.1.3",
       "arch": "amd64",
-      "generated": "2026-11-29T08:46:43Z",
+      "generated": "2026-11-30T09:06:17Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2618,6 +2636,13 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
               "MIT"
             ],
             "name": "expat",
@@ -2708,6 +2733,13 @@
             ],
             "name": "pkg",
             "version": "2.9.3"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
           },
           {
             "licenses": [
@@ -3348,11 +3380,6 @@
             "version": "50.0.2"
           },
           {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          },
-          {
             "name": "feedparser",
             "purl": "",
             "version": "6.0.12"
@@ -3624,15 +3651,15 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 126,
+        "freebsd": 128,
         "go": 0,
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 72,
+        "python": 71,
         "ruby": 0,
         "rust": 0,
-        "total": 198
+        "total": 199
       }
     }
   }
