@@ -1,8 +1,50 @@
 ARG BASE_VERSION=15-latest
+
+# --- Stage 1: fetch SABnzbd and build its pinned sabctools C++ extension ---
+FROM ghcr.io/daemonless/base-exec:${BASE_VERSION} AS builder
+
+ARG UPSTREAM_URL="https://api.github.com/repos/sabnzbd/sabnzbd/releases/latest"
+ARG UPSTREAM_JQ=".tag_name"
+
+RUN pkg update && \
+    pkg install -y python3 py312-pip cmake-core ninja \
+        FreeBSD-clang FreeBSD-clang-dev FreeBSD-clibs-dev \
+        FreeBSD-toolchain FreeBSD-runtime-dev && \
+    pkg clean -ay && \
+    rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
+
+RUN mkdir -p /app/sabnzbd && \
+    chmod 755 /app && \
+    SABNZBD_VERSION=$(fetch -qo - "${UPSTREAM_URL}" | jq -r "${UPSTREAM_JQ}") && \
+    test -n "${SABNZBD_VERSION}" -a "${SABNZBD_VERSION}" != "null" && \
+    echo "Downloading SABnzbd ${SABNZBD_VERSION}" && \
+    fetch -qo /tmp/sabnzbd.tar.gz "https://github.com/sabnzbd/sabnzbd/releases/download/${SABNZBD_VERSION}/SABnzbd-${SABNZBD_VERSION}-src.tar.gz" && \
+    LANG=C.UTF-8 tar xzf /tmp/sabnzbd.tar.gz -C /app/sabnzbd --strip-components=1 && \
+    test -f /app/sabnzbd/SABnzbd.py && \
+    chmod -R o+rX /app/sabnzbd && \
+    printf "UpdateMethod=docker\nPackageVersion=%s\nPackageAuthor=[daemonless](https://github.com/daemonless/daemonless)\n" "$SABNZBD_VERSION" > /app/sabnzbd/package_info && \
+    echo "$SABNZBD_VERSION" > /app/version && \
+    rm -f /tmp/sabnzbd.tar.gz
+
+# FreeBSD's py312-sabctools lags behind SABnzbd 5.2+'s sabctools==10.5.0 (FileWriter).
+# Build the exact version pinned in requirements.txt using system cmake/ninja.
+RUN SABCTOOLS_VER=$(sed -n 's/^sabctools==\([^[:space:];#]*\).*/\1/p' /app/sabnzbd/requirements.txt | head -n 1) && \
+    test -n "${SABCTOOLS_VER}" && \
+    echo "Building sabctools==${SABCTOOLS_VER}" && \
+    python3 -m venv /tmp/venv && \
+    /tmp/venv/bin/pip install --no-cache-dir "scikit-build-core>=0.10" && \
+    CMAKE_EXECUTABLE=/usr/local/bin/cmake \
+    CMAKE_MAKE_PROGRAM=/usr/local/bin/ninja \
+    /tmp/venv/bin/pip install --no-cache-dir --no-deps --no-build-isolation \
+        --target=/opt/sabctools "sabctools==${SABCTOOLS_VER}" && \
+    chmod -R o+rX /opt/sabctools && \
+    rm -rf /tmp/venv
+
+# --- Stage 2: runtime ---
 FROM ghcr.io/daemonless/base-exec:${BASE_VERSION}
 
 ARG FREEBSD_ARCH=amd64
-ARG PACKAGES="python3 py312-sabctools py312-sqlite3 py312-cryptography py312-feedparser py312-configobj py312-cherrypy py312-portend py312-chardet py312-pysocks py312-guessit py312-puremagic py312-rarfile py312-hachoir py312-apprise par2cmdline-turbo unrar 7-zip ca_root_nss"
+ARG PACKAGES="python3 py312-sqlite3 py312-cryptography py312-feedparser py312-configobj py312-starlette py312-uvicorn py312-python-multipart py312-httptools py312-itsdangerous py312-cheetah3 py312-more-itertools py312-sniffio py312-chardet py312-pysocks py312-guessit py312-puremagic py312-rarfile py312-hachoir py312-apprise par2cmdline-turbo unrar 7-zip ca_root_nss"
 ARG UPSTREAM_URL="https://api.github.com/repos/sabnzbd/sabnzbd/releases/latest"
 ARG UPSTREAM_JQ=".tag_name"
 {%- if ports %}
@@ -46,18 +88,10 @@ RUN pkg-slim enable && \
     pkg clean -ay && \
     rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
 
-# Download and install SABnzbd from GitHub
-RUN mkdir -p /app/sabnzbd && \
-    chmod 755 /app && \
-    SABNZBD_VERSION=$(fetch -qo - "${UPSTREAM_URL}" | jq -r "${UPSTREAM_JQ}") && \
-    echo "Downloading SABnzbd ${SABNZBD_VERSION}" && \
-    fetch -qo /tmp/sabnzbd.tar.gz "https://github.com/sabnzbd/sabnzbd/releases/download/${SABNZBD_VERSION}/SABnzbd-${SABNZBD_VERSION}-src.tar.gz" && \
-    LANG=C.UTF-8 tar xzf /tmp/sabnzbd.tar.gz -C /app/sabnzbd --strip-components=1 && \
-    test -f /app/sabnzbd/SABnzbd.py && \
-    chmod -R o+rX /app/sabnzbd && \
-    printf "UpdateMethod=docker\nPackageVersion=%s\nPackageAuthor=[daemonless](https://github.com/daemonless/daemonless)\n" "$SABNZBD_VERSION" > /app/sabnzbd/package_info && \
-    echo "$SABNZBD_VERSION" > /app/version && \
-    rm -f /tmp/sabnzbd.tar.gz
+# Copy SABnzbd source, version, and compiled sabctools from builder
+COPY --from=builder /app/sabnzbd /app/sabnzbd
+COPY --from=builder /app/version /app/version
+COPY --from=builder /opt/sabctools /usr/local/lib/python3.12/site-packages
 
 # Create directories
 RUN mkdir -p /config /downloads/complete /downloads/incomplete && \
