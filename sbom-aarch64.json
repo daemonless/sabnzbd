@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-14T14:11:11Z",
+  "generated": "2026-12-14T23:41:50Z",
   "image": "sabnzbd",
   "tags": {
     "latest-aarch64": {
       "app_version": "5.2.0",
       "arch": "aarch64",
-      "generated": "2026-12-14T14:05:51Z",
+      "generated": "2026-12-14T23:38:48Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -295,6 +295,13 @@
           },
           {
             "licenses": [
+              "MIT"
+            ],
+            "name": "http-parser",
+            "version": "2.9.4"
+          },
+          {
+            "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "indexinfo",
@@ -374,6 +381,13 @@
             "licenses": [
               "BSD3CLAUSE"
             ],
+            "name": "py312-Jinja2",
+            "version": "3.1.6_2"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE"
+            ],
             "name": "py312-PGPy",
             "version": "0.6.0"
           },
@@ -388,15 +402,8 @@
             "licenses": [
               "MIT"
             ],
-            "name": "py312-annotated-doc",
-            "version": "0.0.7"
-          },
-          {
-            "licenses": [
-              "MIT"
-            ],
-            "name": "py312-annotated-types",
-            "version": "0.8.0"
+            "name": "py312-anyio",
+            "version": "4.16.0"
           },
           {
             "licenses": [
@@ -404,6 +411,14 @@
             ],
             "name": "py312-apprise",
             "version": "1.13.1_1"
+          },
+          {
+            "licenses": [
+              "BSD-3-Clause",
+              "Unicode-3.0"
+            ],
+            "name": "py312-babel",
+            "version": "2.19.0"
           },
           {
             "licenses": [
@@ -458,20 +473,6 @@
             "licenses": [
               "BSD3CLAUSE"
             ],
-            "name": "py312-cheroot",
-            "version": "11.1.2"
-          },
-          {
-            "licenses": [
-              "BSD3CLAUSE"
-            ],
-            "name": "py312-cherrypy",
-            "version": "18.10.0_1"
-          },
-          {
-            "licenses": [
-              "BSD3CLAUSE"
-            ],
             "name": "py312-click",
             "version": "8.5.0_1"
           },
@@ -499,13 +500,6 @@
           },
           {
             "licenses": [
-              "PSFL"
-            ],
-            "name": "py312-formencode",
-            "version": "2.1.1"
-          },
-          {
-            "licenses": [
               "MIT"
             ],
             "name": "py312-gntp",
@@ -517,6 +511,20 @@
             ],
             "name": "py312-guessit",
             "version": "4.5.5"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "py312-h11",
+            "version": "0.16.0"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "py312-h2",
+            "version": "4.4.1"
           },
           {
             "licenses": [
@@ -536,6 +544,55 @@
           },
           {
             "licenses": [
+              "MIT"
+            ],
+            "name": "py312-hpack",
+            "version": "4.2.0_1"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE"
+            ],
+            "name": "py312-httpcore",
+            "version": "1.0.9"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE"
+            ],
+            "name": "py312-httpcore2",
+            "version": "2.16.0"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "py312-httptools",
+            "version": "0.9.0"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE"
+            ],
+            "name": "py312-httpx",
+            "version": "0.28.1_3"
+          },
+          {
+            "licenses": [
+              "BSD3CLAUSE"
+            ],
+            "name": "py312-httpx2",
+            "version": "2.16.0"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "py312-hyperframe",
+            "version": "6.1.0"
+          },
+          {
+            "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "py312-idna",
@@ -543,31 +600,10 @@
           },
           {
             "licenses": [
-              "MIT"
+              "BSD3CLAUSE"
             ],
-            "name": "py312-jaraco.collections",
-            "version": "5.2.1"
-          },
-          {
-            "licenses": [
-              "MIT"
-            ],
-            "name": "py312-jaraco.context",
-            "version": "6.1.2"
-          },
-          {
-            "licenses": [
-              "MIT"
-            ],
-            "name": "py312-jaraco.functools",
-            "version": "4.6.0"
-          },
-          {
-            "licenses": [
-              "MIT"
-            ],
-            "name": "py312-jaraco.text",
-            "version": "4.3.0"
+            "name": "py312-itsdangerous",
+            "version": "2.2.0"
           },
           {
             "licenses": [
@@ -578,17 +614,10 @@
           },
           {
             "licenses": [
-              "MIT"
+              "BSD3CLAUSE"
             ],
-            "name": "py312-markdown-it-py",
-            "version": "4.3.0"
-          },
-          {
-            "licenses": [
-              "MIT"
-            ],
-            "name": "py312-mdurl",
-            "version": "0.1.2_2"
+            "name": "py312-markupsafe",
+            "version": "3.0.4"
           },
           {
             "licenses": [
@@ -606,17 +635,17 @@
           },
           {
             "licenses": [
+              "APACHE20"
+            ],
+            "name": "py312-opentelemetry-api",
+            "version": "1.45.2"
+          },
+          {
+            "licenses": [
               "EPL"
             ],
             "name": "py312-paho-mqtt",
             "version": "2.1.0"
-          },
-          {
-            "licenses": [
-              "MIT"
-            ],
-            "name": "py312-portend",
-            "version": "3.2.1"
           },
           {
             "licenses": [
@@ -657,34 +686,6 @@
             "licenses": [
               "MIT"
             ],
-            "name": "py312-pydantic-core",
-            "version": "2.50.5"
-          },
-          {
-            "licenses": [
-              "MIT"
-            ],
-            "name": "py312-pydantic2",
-            "version": "2.14.4"
-          },
-          {
-            "licenses": [
-              "BSD3CLAUSE"
-            ],
-            "name": "py312-pydispatcher",
-            "version": "2.0.7_1"
-          },
-          {
-            "licenses": [
-              "BSD2CLAUSE"
-            ],
-            "name": "py312-pygments",
-            "version": "2.21.0_1"
-          },
-          {
-            "licenses": [
-              "MIT"
-            ],
             "name": "py312-pyjwt",
             "version": "2.15.1_1"
           },
@@ -701,6 +702,13 @@
             ],
             "name": "py312-python-dateutil",
             "version": "2.9.0"
+          },
+          {
+            "licenses": [
+              "APACHE20"
+            ],
+            "name": "py312-python-multipart",
+            "version": "0.0.34"
           },
           {
             "licenses": [
@@ -739,38 +747,10 @@
           },
           {
             "licenses": [
-              "MIT"
-            ],
-            "name": "py312-rich",
-            "version": "15.0.0"
-          },
-          {
-            "licenses": [
-              "GPLv2+"
-            ],
-            "name": "py312-sabctools",
-            "version": "9.6.3"
-          },
-          {
-            "licenses": [
-              "MIT"
-            ],
-            "name": "py312-setuptools",
-            "version": "63.1.0_4"
-          },
-          {
-            "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "py312-sgmllib3k",
             "version": "1.0.0_1"
-          },
-          {
-            "licenses": [
-              "ISCL"
-            ],
-            "name": "py312-shellingham",
-            "version": "1.5.4_1"
           },
           {
             "licenses": [
@@ -795,6 +775,21 @@
           },
           {
             "licenses": [
+              "MIT",
+              "APACHE20"
+            ],
+            "name": "py312-sniffio",
+            "version": "1.3.1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "py312-socksio",
+            "version": "1.0.0_1"
+          },
+          {
+            "licenses": [
               "PSFL"
             ],
             "name": "py312-sqlite3",
@@ -802,31 +797,17 @@
           },
           {
             "licenses": [
-              "LGPL21"
+              "BSD3CLAUSE"
             ],
-            "name": "py312-sqlobject",
-            "version": "3.14.0"
-          },
-          {
-            "licenses": [
-              "APACHE20"
-            ],
-            "name": "py312-tempora",
-            "version": "5.13.0"
+            "name": "py312-starlette",
+            "version": "1.10.0"
           },
           {
             "licenses": [
               "MIT"
             ],
-            "name": "py312-typer",
-            "version": "0.29.2"
-          },
-          {
-            "licenses": [
-              "MIT"
-            ],
-            "name": "py312-typer-slim",
-            "version": "0.24.0_1"
+            "name": "py312-truststore",
+            "version": "0.10.5"
           },
           {
             "licenses": [
@@ -839,22 +820,15 @@
             "licenses": [
               "MIT"
             ],
-            "name": "py312-typing-inspection",
-            "version": "0.4.5"
-          },
-          {
-            "licenses": [
-              "MIT"
-            ],
             "name": "py312-urllib3",
             "version": "2.8.0_1,1"
           },
           {
             "licenses": [
-              "ZPL21"
+              "BSD3CLAUSE"
             ],
-            "name": "py312-zc.lockfile",
-            "version": "4.1"
+            "name": "py312-uvicorn",
+            "version": "0.54.0_1"
           },
           {
             "name": "python3",
@@ -895,14 +869,9 @@
         "php": [],
         "python": [
           {
-            "name": "CherryPy",
+            "name": "Jinja2",
             "purl": "",
-            "version": "18.10.0"
-          },
-          {
-            "name": "FormEncode",
-            "purl": "",
-            "version": "2.1.1"
+            "version": "3.1.6"
           },
           {
             "name": "PGPy",
@@ -910,29 +879,24 @@
             "version": "0.6.0"
           },
           {
-            "name": "PyDispatcher",
-            "purl": "",
-            "version": "2.0.7"
-          },
-          {
             "name": "aiodns",
             "purl": "",
             "version": "4.0.0"
           },
           {
-            "name": "annotated-doc",
+            "name": "anyio",
             "purl": "",
-            "version": "0.0.7"
-          },
-          {
-            "name": "annotated-types",
-            "purl": "",
-            "version": "0.8.0"
+            "version": "4.16.0"
           },
           {
             "name": "apprise",
             "purl": "",
             "version": "1.13.1"
+          },
+          {
+            "name": "babel",
+            "purl": "",
+            "version": "2.19.0"
           },
           {
             "name": "babelfish",
@@ -970,11 +934,6 @@
             "version": "3.4.0.post5"
           },
           {
-            "name": "cheroot",
-            "purl": "",
-            "version": "11.1.2"
-          },
-          {
             "name": "click",
             "purl": "",
             "version": "8.5.0"
@@ -1005,6 +964,16 @@
             "version": "4.5.5"
           },
           {
+            "name": "h11",
+            "purl": "",
+            "version": "0.16.0"
+          },
+          {
+            "name": "h2",
+            "purl": "",
+            "version": "4.4.1"
+          },
+          {
             "name": "hachoir",
             "purl": "",
             "version": "3.4.0"
@@ -1015,29 +984,49 @@
             "version": "0.15.0"
           },
           {
+            "name": "hpack",
+            "purl": "",
+            "version": "4.2.0"
+          },
+          {
+            "name": "httpcore",
+            "purl": "",
+            "version": "1.0.9"
+          },
+          {
+            "name": "httpcore2",
+            "purl": "",
+            "version": "2.16.0"
+          },
+          {
+            "name": "httptools",
+            "purl": "",
+            "version": "0.9.0"
+          },
+          {
+            "name": "httpx",
+            "purl": "",
+            "version": "0.28.1"
+          },
+          {
+            "name": "httpx2",
+            "purl": "",
+            "version": "2.16.0"
+          },
+          {
+            "name": "hyperframe",
+            "purl": "",
+            "version": "6.1.0"
+          },
+          {
             "name": "idna",
             "purl": "",
             "version": "3.20"
           },
           {
-            "name": "jaraco.collections",
+            "name": "itsdangerous",
             "purl": "",
-            "version": "5.2.1"
-          },
-          {
-            "name": "jaraco.context",
-            "purl": "",
-            "version": "6.1.2"
-          },
-          {
-            "name": "jaraco.functools",
-            "purl": "",
-            "version": "4.6.0"
-          },
-          {
-            "name": "jaraco.text",
-            "purl": "",
-            "version": "4.3.0"
+            "version": "2.2.0"
           },
           {
             "name": "markdown",
@@ -1045,14 +1034,9 @@
             "version": "3.11.3"
           },
           {
-            "name": "markdown-it-py",
+            "name": "markupsafe",
             "purl": "",
-            "version": "4.3.0"
-          },
-          {
-            "name": "mdurl",
-            "purl": "",
-            "version": "0.1.2"
+            "version": "3.0.4"
           },
           {
             "name": "more-itertools",
@@ -1065,14 +1049,14 @@
             "version": "4.0.1"
           },
           {
+            "name": "opentelemetry-api",
+            "purl": "",
+            "version": "1.45.2"
+          },
+          {
             "name": "paho-mqtt",
             "purl": "",
             "version": "2.1.0"
-          },
-          {
-            "name": "portend",
-            "purl": "",
-            "version": "3.2.1"
           },
           {
             "name": "puremagic",
@@ -1100,21 +1084,6 @@
             "version": "3.12"
           },
           {
-            "name": "pydantic",
-            "purl": "",
-            "version": "2.14.4"
-          },
-          {
-            "name": "pydantic_core",
-            "purl": "",
-            "version": "2.50.5"
-          },
-          {
-            "name": "pygments",
-            "purl": "",
-            "version": "2.21.0"
-          },
-          {
             "name": "pyjwt",
             "purl": "",
             "version": "2.15.1"
@@ -1128,6 +1097,11 @@
             "name": "python-dateutil",
             "purl": "",
             "version": "2.9.0"
+          },
+          {
+            "name": "python-multipart",
+            "purl": "",
+            "version": "0.0.34"
           },
           {
             "name": "pyyaml",
@@ -1155,29 +1129,14 @@
             "version": "2.0.0"
           },
           {
-            "name": "rich",
-            "purl": "",
-            "version": "15.0.0"
-          },
-          {
             "name": "sabctools",
             "purl": "",
-            "version": "9.6.3"
-          },
-          {
-            "name": "setuptools",
-            "purl": "",
-            "version": "63.1.0"
+            "version": "10.5.0"
           },
           {
             "name": "sgmllib3k",
             "purl": "",
             "version": "1.0.0"
-          },
-          {
-            "name": "shellingham",
-            "purl": "",
-            "version": "1.5.4"
           },
           {
             "name": "six",
@@ -1195,34 +1154,29 @@
             "version": "2.2.4"
           },
           {
+            "name": "sniffio",
+            "purl": "",
+            "version": "1.3.1"
+          },
+          {
+            "name": "socksio",
+            "purl": "",
+            "version": "1.0.0"
+          },
+          {
             "name": "sqlite3",
             "purl": "",
             "version": "3.12.16"
           },
           {
-            "name": "sqlobject",
+            "name": "starlette",
             "purl": "",
-            "version": "3.14.0"
+            "version": "1.10.0"
           },
           {
-            "name": "tempora",
+            "name": "truststore",
             "purl": "",
-            "version": "5.13.0"
-          },
-          {
-            "name": "typer",
-            "purl": "",
-            "version": "0.29.2"
-          },
-          {
-            "name": "typer-slim",
-            "purl": "",
-            "version": "0.24.0"
-          },
-          {
-            "name": "typing-inspection",
-            "purl": "",
-            "version": "0.4.5"
+            "version": "0.10.5"
           },
           {
             "name": "typing_extensions",
@@ -1235,9 +1189,9 @@
             "version": "2.8.0"
           },
           {
-            "name": "zc.lockfile",
+            "name": "uvicorn",
             "purl": "",
-            "version": "4.1"
+            "version": "0.54.0"
           }
         ],
         "ruby": [],
@@ -1246,21 +1200,21 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 125,
+        "freebsd": 121,
         "go": 0,
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 69,
+        "python": 65,
         "ruby": 0,
         "rust": 0,
-        "total": 194
+        "total": 186
       }
     },
     "pkg-aarch64": {
       "app_version": "5.1.3",
       "arch": "aarch64",
-      "generated": "2026-12-14T14:05:55Z",
+      "generated": "2026-12-14T23:38:52Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2376,7 +2330,7 @@
     "pkg-latest-aarch64": {
       "app_version": "5.1.3",
       "arch": "aarch64",
-      "generated": "2026-12-14T14:06:00Z",
+      "generated": "2026-12-14T23:38:57Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
