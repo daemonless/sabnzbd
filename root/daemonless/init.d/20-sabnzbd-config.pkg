@@ -6,9 +6,14 @@
 
 echo "[sabnzbd-pkg] Setting up config directory"
 
-# Ensure directories exist and have correct ownership (bsd user configured by base image)
-mkdir -p /config /downloads/complete /downloads/incomplete
-chown -R bsd:bsd /config /downloads
+# Ensure directories exist; never chown /downloads (user mount).
+mkdir -p /config /downloads 2>/dev/null || true
+if [ "$(id -u)" = 0 ]; then
+    chown -R bsd:bsd /config
+    dsu bsd mkdir -p /downloads/complete /downloads/incomplete 2>/dev/null || true
+else
+    mkdir -p /downloads/complete /downloads/incomplete 2>/dev/null || true
+fi
 
 # HOST_ALLOWLIST: names SABnzbd answers to, added to its host_whitelist.
 # HOST_WHITELIST is the older name for the same thing; both are read.
@@ -27,7 +32,9 @@ host_whitelist = ${HOST_ALLOWLIST}
 download_dir = /downloads/incomplete
 complete_dir = /downloads/complete
 EOF
-    chown bsd:bsd /config/sabnzbd.ini
+    if [ "$(id -u)" = 0 ]; then
+        chown bsd:bsd /config/sabnzbd.ini
+    fi
 fi
 
 # Add the names in HOST_ALLOWLIST to host_whitelist in an existing config,

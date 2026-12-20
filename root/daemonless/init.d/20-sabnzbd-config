@@ -9,14 +9,19 @@ PUID=${PUID:-1000}
 PGID=${PGID:-1000}
 
 # Update sabnzbd user/group IDs if different from default
-if [ "$PUID" != "359" ] || [ "$PGID" != "359" ]; then
+if [ "$(id -u)" = 0 ] && { [ "$PUID" != "359" ] || [ "$PGID" != "359" ]; }; then
     echo "Setting sabnzbd UID:GID to $PUID:$PGID"
     pw groupmod sabnzbd -g "$PGID" 2>/dev/null || true
 fi
 
-# Ensure directories exist and have correct ownership
-mkdir -p /config /downloads/complete /downloads/incomplete
-chown -R bsd:bsd /config /downloads /app/sabnzbd
+# Ensure directories exist; never chown /downloads (user mount).
+mkdir -p /config /downloads 2>/dev/null || true
+if [ "$(id -u)" = 0 ]; then
+    chown -R bsd:bsd /config /app/sabnzbd
+    dsu bsd mkdir -p /downloads/complete /downloads/incomplete 2>/dev/null || true
+else
+    mkdir -p /downloads/complete /downloads/incomplete 2>/dev/null || true
+fi
 
 # HOST_ALLOWLIST: names SABnzbd answers to, added to its host_whitelist.
 # HOST_WHITELIST is the older name for the same thing; both are read.
@@ -35,7 +40,9 @@ host_whitelist = ${HOST_ALLOWLIST}
 download_dir = /downloads/incomplete
 complete_dir = /downloads/complete
 EOF
-    chown bsd:bsd /config/sabnzbd.ini
+    if [ "$(id -u)" = 0 ]; then
+        chown bsd:bsd /config/sabnzbd.ini
+    fi
 fi
 
 # Add the names in HOST_ALLOWLIST to host_whitelist in an existing config,
