@@ -3,7 +3,7 @@ name: sabnzbd
 x-daemonless:
   title: "SABnzbd"
   icon: ":material-download-network:"
-  category: "Downloaders"
+  category: "Media Automation"
   description: "Free and easy binary newsreader that automates the downloading and processing of Usenet content."
   upstream_url: "https://github.com/sabnzbd/sabnzbd"
   web_url: "https://sabnzbd.org/"
